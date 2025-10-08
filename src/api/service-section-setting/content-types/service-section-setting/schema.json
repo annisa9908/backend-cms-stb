@@ -1,0 +1,21 @@
+{
+  "kind": "singleType",
+  "collectionName": "service_section_settings",
+  "info": {
+    "singularName": "service-section-setting",
+    "pluralName": "service-section-settings",
+    "displayName": "Service Section Setting"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "blocks"
+    }
+  }
+}

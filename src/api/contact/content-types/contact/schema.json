@@ -1,0 +1,30 @@
+{
+  "kind": "singleType",
+  "collectionName": "contacts",
+  "info": {
+    "singularName": "contact",
+    "pluralName": "contacts",
+    "displayName": "Contact"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "phone": {
+      "type": "string"
+    },
+    "head_office": {
+      "type": "string"
+    },
+    "development_office": {
+      "type": "string"
+    },
+    "website_url": {
+      "type": "string"
+    },
+    "map_embed_code": {
+      "type": "text"
+    }
+  }
+}
